@@ -1,0 +1,60 @@
+{
+  "graph_info": {
+    "dataset_id": "noaa-ghcnd",
+    "name": "NOAA Global Historical Climatology Network Daily",
+    "description": "Daily land surface weather observations (temperature, precipitation) from global stations.",
+    "source_name": "NOAA National Centers for Environmental Information",
+    "source_url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+    "domains": [
+      "Energy & Climate",
+      "Weather"
+    ],
+    "geographies": [
+      "United States",
+      "Global"
+    ],
+    "data_types": [
+      "Sensor / Observational"
+    ],
+    "use_cases": [
+      "Weather-disruption analysis",
+      "Controlling for weather in economic studies"
+    ],
+    "update_frequency": "Daily",
+    "access_method": "API",
+    "cost": "Free",
+    "coverage_start": "1763",
+    "coverage_end": "Present",
+    "geographic_granularity": "Weather station",
+    "temporal_granularity": "Daily",
+    "format": [
+      "API",
+      "CSV"
+    ],
+    "license": "Public domain (US Government)",
+    "content_access_tier": "live_api"
+  },
+  "knowledge_content": {
+    "overview": "GHCN-Daily is NOAA's integrated database of daily climate summaries from land surface stations worldwide, spanning over 100,000 stations. It is the standard source for historical daily temperature and precipitation and is widely used as a weather control variable in economics and public-health research.",
+    "whats_inside": "Daily max/min temperature, precipitation, snowfall, station metadata.",
+    "how_to_access": "Use the NCEI Access Data Service API, or bulk-download by station from the NCEI FTP/HTTP endpoint.",
+    "example_uses": [
+      "Linking heat waves to air-quality or health spikes.",
+      "Weather-adjusting retail or energy demand models."
+    ],
+    "gotchas": "Station density and record length vary hugely by country and era; missing values are common in older records.",
+    "sample_query_or_code": "GET https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00013722",
+    "faq": [
+      {
+        "q": "How far back does it go?",
+        "a": "Some stations reach the 1700s, but dense coverage is 20th century onward."
+      }
+    ]
+  },
+  "safety_and_quality": {
+    "ethical_flags": "None",
+    "quality_notes": "Well-documented QA flags; check flags before using.",
+    "curator": "Atharva Jog",
+    "last_verified": "2026-07-10"
+  }
+}

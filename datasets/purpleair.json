@@ -1,0 +1,59 @@
+{
+  "graph_info": {
+    "dataset_id": "purpleair",
+    "name": "PurpleAir Sensor Network",
+    "description": "Real-time crowd-sourced air quality readings from low-cost PM sensors worldwide.",
+    "source_name": "PurpleAir",
+    "source_url": "https://www2.purpleair.com/",
+    "domains": [
+      "Infrastructure & Environment",
+      "Air Quality"
+    ],
+    "geographies": [
+      "United States",
+      "Global"
+    ],
+    "data_types": [
+      "Sensor / Observational"
+    ],
+    "use_cases": [
+      "Hyperlocal air-quality monitoring",
+      "Filling gaps between EPA monitors"
+    ],
+    "update_frequency": "Real-time",
+    "access_method": "API",
+    "cost": "Freemium",
+    "coverage_start": "2017",
+    "coverage_end": "Present",
+    "geographic_granularity": "Individual sensor",
+    "temporal_granularity": "~2 minutes",
+    "format": [
+      "API"
+    ],
+    "license": "PurpleAir Data License",
+    "content_access_tier": "live_api"
+  },
+  "knowledge_content": {
+    "overview": "PurpleAir is a network of privately owned low-cost air sensors that report PM2.5 in near real time. Because sensors are dense in populated areas, it complements the sparse official EPA monitor network with hyperlocal coverage, at the cost of lower calibration accuracy.",
+    "whats_inside": "Sensor-level PM1/PM2.5/PM10 readings, humidity, temperature, lat/lon.",
+    "how_to_access": "Request a free API key from PurpleAir, then query sensor data by ID or bounding box.",
+    "example_uses": [
+      "Mapping wildfire smoke block-by-block.",
+      "Cross-checking official monitors during pollution events."
+    ],
+    "gotchas": "Consumer sensors need correction factors; raw readings overstate PM2.5 in humid or smoky conditions.",
+    "sample_query_or_code": "GET https://api.purpleair.com/v1/sensors?fields=pm2.5&nwlat=..&selat=..",
+    "faq": [
+      {
+        "q": "Is it as accurate as EPA?",
+        "a": "No, it trades calibration accuracy for density and immediacy."
+      }
+    ]
+  },
+  "safety_and_quality": {
+    "ethical_flags": "Sensor locations can reveal private residences \u2014 show at area level.",
+    "quality_notes": "Needs EPA correction factor for research use.",
+    "curator": "Atharva Jog",
+    "last_verified": "2026-07-10"
+  }
+}

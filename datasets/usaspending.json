@@ -1,0 +1,61 @@
+{
+  "graph_info": {
+    "dataset_id": "usaspending",
+    "name": "USAspending.gov Federal Spending",
+    "description": "Records of US federal government awards, contracts, grants, and payments.",
+    "source_name": "US Department of the Treasury",
+    "source_url": "https://www.usaspending.gov/",
+    "domains": [
+      "Government Spending",
+      "Commerce, Supply Chain & Finance",
+      "Procurement"
+    ],
+    "geographies": [
+      "United States"
+    ],
+    "data_types": [
+      "Administrative / Government Record",
+      "Financial / Market"
+    ],
+    "use_cases": [
+      "Tracking federal contract flows to sectors",
+      "Regional economic-activity proxy"
+    ],
+    "update_frequency": "Daily",
+    "access_method": "API",
+    "cost": "Free",
+    "coverage_start": "2001",
+    "coverage_end": "Present",
+    "geographic_granularity": "Award recipient / congressional district",
+    "temporal_granularity": "Daily",
+    "format": [
+      "API",
+      "Bulk Download"
+    ],
+    "license": "Public domain (US Government)",
+    "content_access_tier": "live_api"
+  },
+  "knowledge_content": {
+    "overview": "USAspending.gov is the official open-data source for how the US federal government spends money, covering contracts, grants, loans, and direct payments. It links spending to recipients, agencies, programs, and geographies, making it a rich proxy for federally driven economic activity.",
+    "whats_inside": "Award amounts, recipients, awarding agency, place of performance, NAICS/PSC codes, dates.",
+    "how_to_access": "Query the public REST API at api.usaspending.gov, or bulk-download award archives.",
+    "example_uses": [
+      "Measuring federal contract inflows to a region or industry.",
+      "Tracking agency procurement trends over time."
+    ],
+    "gotchas": "Sub-award and reporting lags exist; some fields are self-reported by recipients and inconsistently coded.",
+    "sample_query_or_code": "POST https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "faq": [
+      {
+        "q": "Does it include classified spending?",
+        "a": "No, classified and certain intelligence spending is excluded."
+      }
+    ]
+  },
+  "safety_and_quality": {
+    "ethical_flags": "None \u2014 public record.",
+    "quality_notes": "Recipient-reported fields vary in quality.",
+    "curator": "Atharva Jog",
+    "last_verified": "2026-07-10"
+  }
+}

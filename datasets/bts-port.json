@@ -1,0 +1,60 @@
+{
+  "graph_info": {
+    "dataset_id": "bts-port",
+    "name": "BTS Port Performance Freight Statistics",
+    "description": "Vessel calls, container throughput, and freight metrics at major US ports.",
+    "source_name": "Bureau of Transportation Statistics",
+    "source_url": "https://www.bts.gov/browse-statistical-products-and-data/port-performance/port-performance-freight-statistics-program",
+    "domains": [
+      "Mobility & Transportation",
+      "Shipping",
+      "Trade"
+    ],
+    "geographies": [
+      "United States"
+    ],
+    "data_types": [
+      "Administrative / Government Record"
+    ],
+    "use_cases": [
+      "Studying port congestion",
+      "Supply-chain disruption analysis"
+    ],
+    "update_frequency": "Monthly",
+    "access_method": "Bulk Download",
+    "cost": "Free",
+    "coverage_start": "2016",
+    "coverage_end": "Present",
+    "geographic_granularity": "Port",
+    "temporal_granularity": "Monthly",
+    "format": [
+      "CSV",
+      "Excel"
+    ],
+    "license": "Public domain (US Government)",
+    "content_access_tier": "bulk_file"
+  },
+  "knowledge_content": {
+    "overview": "The BTS Port Performance Freight Statistics Program publishes throughput and vessel-activity metrics for the largest US ports. It is a key public source for studying maritime freight flows and port congestion, complementing commercial vessel-tracking (AIS) data that is often paywalled.",
+    "whats_inside": "Monthly TEU throughput, vessel calls, dwell metrics by port.",
+    "how_to_access": "Download the CSV/Excel tables from the BTS Port Performance program page; refresh monthly.",
+    "example_uses": [
+      "Building a port-congestion index.",
+      "Correlating throughput with weather or federal freight spending."
+    ],
+    "gotchas": "Only the largest ports are covered; monthly granularity misses short-lived congestion spikes.",
+    "sample_query_or_code": "N/A \u2014 download tables directly from the BTS program page.",
+    "faq": [
+      {
+        "q": "Is vessel-level data included?",
+        "a": "No, figures are aggregated to the port-month level."
+      }
+    ]
+  },
+  "safety_and_quality": {
+    "ethical_flags": "None \u2014 aggregated.",
+    "quality_notes": "Definitions changed slightly across program years; check methodology notes.",
+    "curator": "Atharva Jog",
+    "last_verified": "2026-07-10"
+  }
+}

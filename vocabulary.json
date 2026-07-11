@@ -1,0 +1,58 @@
+{
+  "_comment": "The single source of truth for approved terms. The JSON schema references these. Two-tier domains: broad curation areas + specific topic tags.",
+
+  "domain_areas": [
+    "Health & Biomedical",
+    "Food & Agriculture",
+    "Social Services & Welfare",
+    "Energy & Climate",
+    "Mobility & Transportation",
+    "Education",
+    "Commerce, Supply Chain & Finance",
+    "Government Spending",
+    "Crime & Public Safety",
+    "Census & Demographics",
+    "Labor & Employment",
+    "Real Estate & Housing",
+    "Infrastructure & Environment"
+  ],
+
+  "domain_tags": [
+    "Air Quality",
+    "Weather",
+    "Water",
+    "Emissions",
+    "Shipping",
+    "Aviation",
+    "Traffic",
+    "Public Health",
+    "Hospitals",
+    "Government Spending",
+    "Procurement",
+    "Trade",
+    "Energy Prices",
+    "Electricity",
+    "Agriculture",
+    "Crime",
+    "Housing Prices",
+    "Rentals",
+    "Employment",
+    "Wages",
+    "Population"
+  ],
+
+  "data_types": [
+    "Sensor / Observational",
+    "Administrative / Government Record",
+    "Survey",
+    "Transactional",
+    "Geospatial",
+    "Text / Document",
+    "Financial / Market"
+  ],
+
+  "update_frequency": ["Real-time", "Daily", "Weekly", "Monthly", "Quarterly", "Annual", "Irregular", "Static"],
+  "access_method": ["API", "Bulk Download", "Web Scrape", "Manual Request", "Subscription"],
+  "cost": ["Free", "Freemium", "Paid"],
+  "content_access_tier": ["live_api", "bulk_file", "documentation_only"]
+}

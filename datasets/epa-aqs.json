@@ -1,0 +1,59 @@
+{
+  "graph_info": {
+    "dataset_id": "epa-aqs",
+    "name": "EPA Air Quality System (AQS)",
+    "description": "Hourly and daily ambient air pollution measurements from US regulatory monitors.",
+    "source_name": "US Environmental Protection Agency",
+    "source_url": "https://www.epa.gov/aqs",
+    "domains": [
+      "Infrastructure & Environment",
+      "Air Quality"
+    ],
+    "geographies": [
+      "United States"
+    ],
+    "data_types": [
+      "Sensor / Observational"
+    ],
+    "use_cases": [
+      "Public-health signal tracking",
+      "Industrial-activity proxy"
+    ],
+    "update_frequency": "Daily",
+    "access_method": "API",
+    "cost": "Free",
+    "coverage_start": "1980",
+    "coverage_end": "Present",
+    "geographic_granularity": "Monitor point / county",
+    "temporal_granularity": "Hourly",
+    "format": [
+      "API",
+      "CSV"
+    ],
+    "license": "Public domain (US Government)",
+    "content_access_tier": "live_api"
+  },
+  "knowledge_content": {
+    "overview": "The EPA Air Quality System collects and stores air pollution data from monitoring stations across the United States. It covers pollutants like PM2.5, ozone, and nitrogen dioxide, and is the backbone of US air quality reporting and regulation.",
+    "whats_inside": "Pollutant concentration readings, monitor site locations, timestamps, and QA flags.",
+    "how_to_access": "Register for a free API key at aqs.epa.gov, then query by state, county, or monitor site.",
+    "example_uses": [
+      "Tracking PM2.5 spikes near industrial areas as a factory-activity proxy.",
+      "Studying air quality vs public-health outcomes by county."
+    ],
+    "gotchas": "Monitor coverage is sparse in rural areas. Validated data can lag 3-6 months behind preliminary readings.",
+    "sample_query_or_code": "GET https://aqs.epa.gov/data/api/dailyData/byCounty?param=88101&state=37&county=063",
+    "faq": [
+      {
+        "q": "Is this real-time?",
+        "a": "Preliminary readings appear with a short delay; validated data takes months."
+      }
+    ]
+  },
+  "safety_and_quality": {
+    "ethical_flags": "None",
+    "quality_notes": "Long history but uneven geographic coverage.",
+    "curator": "Atharva Jog",
+    "last_verified": "2026-07-10"
+  }
+}
